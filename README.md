@@ -320,20 +320,11 @@ This project is licensed under the **Unspecified License** (as no `LICENSE` file
 -   **MongoDB & Mongoose**: For flexible data storage.
 <!-- TODO: Add any other significant libraries, tools, or individuals/communities that inspired or contributed to the project. -->
 
-## 📞 Support & Contact
-
-If you have any questions, encounter issues, or want to suggest improvements:
-
--   🐛 **Issues**: Report bugs or suggest features via [GitHub Issues](https://github.com/ayush-68789/Medi-Mate/issues).
--   📧 Email: [ayush.chaurasia@gmail.com] T
--   <!-- 💬 Discussions: [GitHub Discussions](https://github.com/ayush-68789/Medi-Mate/discussions) -->
-
----
 
 <div align="center">
 
 **⭐ Star this repo if you find it helpful!**
 
-Made with ❤️ by [ayush-68789](https://github.com/ayush-68789)
+Made with ❤️ by [Rohit-Palawat](https://github.com/Rohit-Palawat)
 
 </div>
